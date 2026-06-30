@@ -11,30 +11,44 @@ API para controle de empréstimo de documentos arquivísticos. Permite cadastrar
 - SQLite
 
 ## Estrutura do projeto
+
+```
 arquivodoc-backend/
-model/
-base.py         # classe base dos modelos
-documento.py    # modelo da tabela de documentos
-emprestimo.py   # modelo da tabela de empréstimos
-schemas/
-documento.py    # schemas de entrada e saída para documentos
-emprestimo.py   # schemas de entrada e saída para empréstimos
-error.py        # schema de erro padrão
-database/         # banco de dados SQLite (gerado automaticamente)
-log/              # arquivos de log (gerados automaticamente)
-app.py            # rotas da API
-logger.py         # configuração de logs
-requirements.txt  # dependências do projeto
+  model/
+    base.py         (classe base dos modelos)
+    documento.py    (modelo da tabela de documentos)
+    emprestimo.py   (modelo da tabela de empréstimos)
+  schemas/
+    documento.py    (schemas de entrada e saída para documentos)
+    emprestimo.py   (schemas de entrada e saída para empréstimos)
+    error.py        (schema de erro padrão)
+  database/         (banco de dados SQLite, gerado automaticamente)
+  log/              (arquivos de log, gerados automaticamente)
+  app.py            (rotas da API)
+  logger.py         (configuração de logs)
+  requirements.txt  (dependências do projeto)
+```
 
 ## Instalação
 
 ### 1. Clone o repositório
-git clone https://github.com/seu-usuario/arquivodoc-backend.git
+
+```bash
+git clone https://github.com/anapoffo/arquivodoc-backend.git
 cd arquivodoc-backend
+```
+
 ### 2. Instale as dependências
+
+```bash
 python -m pip install -r requirements.txt
+```
+
 ### 3. Execute a API
+
+```bash
 python -m flask run
+```
 
 A API estará disponível em: http://127.0.0.1:5000
 
