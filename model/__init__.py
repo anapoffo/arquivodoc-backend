@@ -1,11 +1,15 @@
 from sqlalchemy_utils import database_exists, create_database
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy import create_engine
+import os
 
 # importando os elementos definidos no modelo
 from model.base import Base
 from model.documento import Documento
 from model.emprestimo import Emprestimo
+
+# cria a pasta database se não existir
+os.makedirs('database', exist_ok=True)
 
 # url de acesso ao banco (sqlite local)
 db_url = 'sqlite:///database/db.sqlite3'
